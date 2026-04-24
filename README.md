@@ -1,3 +1,22 @@
+# ZenityX Classroom
+
+**ZenityX Classroom** is an online 1:1 teaching platform for language and AI
+tutoring, with full Thai localization and education-focused terminology.
+
+> This project is a **fork of [RustDesk](https://github.com/rustdesk/rustdesk)**
+> (AGPL-3.0). See [NOTICE.md](NOTICE.md) for attribution and licensing details.
+> Complete source code (including all ZenityX modifications) is published
+> here under AGPL-3.0 in compliance with upstream licensing.
+
+- **Maintainer:** ZenityX
+- **Upstream:** https://github.com/rustdesk/rustdesk
+- **License:** GNU AGPL-3.0 ([LICENCE](LICENCE))
+
+Build instructions, architecture, and contribution guidelines below are
+inherited from upstream RustDesk and apply to this fork.
+
+---
+
 <p align="center">
   <img src="res/logo-header.svg" alt="RustDesk - Your remote desktop"><br>
   <a href="#raw-steps-to-build">Build</a> •

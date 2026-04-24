@@ -1,10 +1,10 @@
 [package]
 name = "rustdesk"
 version = "1.4.6"
-authors = ["rustdesk <info@rustdesk.com>"]
+authors = ["ZenityX <contact@zenityx.com>", "rustdesk <info@rustdesk.com>"]
 edition = "2021"
 build= "build.rs"
-description = "RustDesk Remote Desktop"
+description = "ZenityX Classroom — 1:1 online teaching platform, forked from RustDesk (AGPL-3.0)"
 default-run = "rustdesk"
 rust-version = "1.75"
 
